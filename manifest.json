@@ -1,10 +1,10 @@
 {
     "app":  {
-                "currentVersion":  "2.4.1",
-                "latestVersion":  "2.4.1",
+                "currentVersion":  "2.4.2",
+                "latestVersion":  "2.4.2",
                 "updateAvailable":  true,
                 "downloadUrl":  "https://github.com/alloush89/LENANON-CAR/releases/latest/download/LebanonPlates.apk",
-                "sha256":  "f77d10240cef18ffd1c5a46298ef85875d892643342c5dba19ed9c9a7263e959",
+                "sha256":  "f5f1d3a91c5cad7ba2b596c9de4a79cf34671215da7a77651188079f70b9dcc2",
                 "fileSize":  67716554,
                 "description":  "حذف التكرارات باختيار ومعاينة قبل التنفيذ + تحميل قاعدة بيانات قابل للاستئناف وإعادة المحاولة تلقائياً",
                 "changes":  [
