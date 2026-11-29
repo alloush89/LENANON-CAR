@@ -1,17 +1,17 @@
 {
     "app":  {
-                "currentVersion":  "2.4.3",
-                "latestVersion":  "2.4.3",
+                "currentVersion":  "2.4.4",
+                "latestVersion":  "2.4.4",
                 "updateAvailable":  true,
                 "downloadUrl":  "https://github.com/alloush89/LENANON-CAR/releases/latest/download/LebanonPlates.apk",
-                "sha256":  "5b0a2ce17212a7171b24c61f2be7e7f0b02ebe0c823a6c1a8b6595bd14aaa420",
-                "fileSize":  67728842,
-                "description":  "دمج ذكي بنطاق وسياسة تحديث + تنزيل قابل للاستئناف + تحقق من توقيع التحديث وسلامة SQLite",
+                "sha256":  "285ee774f2860854bd29d14ab5951fa02dc5c823c0eb861177f317a395b01680",
+                "fileSize":  67708362,
+                "description":  "دمج ذكي بنطاق وسياسة + تنزيل قابل للاستئناف + تحقق من التوقيع وسلامة SQLite",
                 "changes":  [
-                                "الدمج الذكي: اختيار نطاق المطابقة وسياسة التعامل مع السجلات الموجودة وتخطي المتطابق تماماً",
+                                "الدمج الذكي: نطاق المطابقة وسياسة التعامل مع الموجود وتخطي المتطابق تماماً",
                                 "تنزيل التحديث قابل للاستئناف مع إعادة محاولة وإلغاء مهلة الثلاثين ثانية",
                                 "التحقق الإلزامي من SHA-256 وتوقيع APK قبل التثبيت ومنع التخفيض",
-                                "فحص SQLite quick_check وإزالة محفزات القواعد الخارجية"
+                                "إزالة مسارات تحديث قديمة غير آمنة وفحص SQLite وإزالة المحفزات الخارجية"
                             ],
                 "releaseDate":  "2026-11-29",
                 "minimumRequiredVersion":  "1.8.0",
