@@ -1,35 +1,36 @@
 {
-    "app":  {
-                "currentVersion":  "2.4.5",
-                "latestVersion":  "2.4.5",
-                "updateAvailable":  true,
-                "downloadUrl":  "https://github.com/alloush89/LENANON-CAR/releases/latest/download/LebanonPlates.apk",
-                "sha256":  "76fcd7dea67347a17777c0df141dd31bcbf87233b6205ed5a1656934b35326f6",
-                "fileSize":  67728913,
-                "description":  "سجل تحديثات يعمل دون إنترنت + نافذة «ما الجديد» بعد كل تحديث",
-                "changes":  [
-                                "إصلاح جذري لفتح «سجل التحديثات» وعرض كل الإصدارات دون إنترنت",
-                                "نافذة «ما الجديد» تظهر مرة واحدة بعد كل تحديث وتشرح ما أُضيف أو تغيّر",
-                                "تحديد النسخة المثبتة حالياً داخل سجل الإصدارات",
-                                "🔐 تحديث أمني: شارة «يتضمن تحديثات أمنية» على كل إصدار فيه إصلاحات أمنية",
-                                "🔐 تحديث أمني: استمرار التحقق الإلزامي من SHA-256 وتوقيع APK ومنع التخفيض"
-                            ],
-                "releaseDate":  "2026-11-30",
-                "minimumRequiredVersion":  "1.8.0",
-                "isCritical":  false
-            },
-    "database":  {
-                     "currentVersion":  "2026.07.21",
-                     "latestVersion":  "2026.07.21",
-                     "updateAvailable":  true,
-                     "downloadUrl":  "https://github.com/alloush89/LENANON-CAR/releases/download/db-v2026.07.21/plates.db.zip",
-                     "sha256":  "7a15b3663cc2386fede06f43f6e22aa18e2fe49937dfc98bfcee53b530845a85",
-                     "fileSize":  322616627,
-                     "description":  "قاعدة بيانات لوحات السيارات اللبنانية (21-07-2026) — 3,828,159 سجلاً مع كامل السجل التاريخي",
-                     "changes":  [
-                                     "تحديث قاعدة البيانات بتاريخ 2026-07-21 (3,828,159 سجلاً)"
-                                 ],
-                     "releaseDate":  "2026-07-21"
-                 },
-    "lastUpdated":  "2026-11-30"
+    "app": {
+        "currentVersion": "2.5.1",
+        "latestVersion": "2.5.1",
+        "updateAvailable": true,
+        "downloadUrl": "https://github.com/alloush89/LENANON-CAR/releases/latest/download/LebanonPlates.apk",
+        "sha256": "bc8b445f1f60196681a0cf4c4758ef32f4a021b4412856954ff34e55eb5e57b2",
+        "fileSize": 67987366,
+        "description": "تصدير/استيراد البيانات + إصلاح ANR بعد تنزيل القاعدة + أسماء الأقضية",
+        "changes": [
+            "إصلاح تجمّد التطبيق بعد تنزيل قاعدة البيانات (التحقق خارج خيط الواجهة)",
+            "إزالة بناء الفهارس التلقائي الذي كان يبطئ التنقل بعد التنزيل",
+            "أسماء الأقضية بدل الأرقام في الإحصاءات وبطاقة المركبة",
+            "زر «تصدير بياناتي» و«استيراد بياناتي» في الإعدادات",
+            "إرشادات Auto Blocker وPlay Protect داخل صفحة عن النظام",
+            "خطوة تمهيدية للانتقال إلى 2.6.0 (اسم الحزمة الجديد)"
+        ],
+        "releaseDate": "2026-11-30",
+        "minimumRequiredVersion": "1.8.0",
+        "isCritical": false
+    },
+    "database": {
+        "currentVersion": "2026.07.21",
+        "latestVersion": "2026.07.21",
+        "updateAvailable": true,
+        "downloadUrl": "https://github.com/alloush89/LENANON-CAR/releases/download/db-v2026.07.21/plates.db.zip",
+        "sha256": "7a15b3663cc2386fede06f43f6e22aa18e2fe49937dfc98bfcee53b530845a85",
+        "fileSize": 322616627,
+        "description": "قاعدة بيانات لوحات السيارات اللبنانية (21-07-2026) — 3,828,159 سجلاً مع كامل السجل التاريخي",
+        "changes": [
+            "تحديث قاعدة البيانات بتاريخ 2026-07-21 (3,828,159 سجلاً)"
+        ],
+        "releaseDate": "2026-07-21"
+    },
+    "lastUpdated": "2026-11-30"
 }
